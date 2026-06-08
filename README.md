@@ -11,8 +11,8 @@ This repro does **not** set `declaration: true` explicitly. It only sets `compos
 ## Repro steps
 
 ```sh
-npm install
-npm run typecheck:repro
+pnpm install
+pnpm typecheck:repro
 ```
 
 ## Expected result
