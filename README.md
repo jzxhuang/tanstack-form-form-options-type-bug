@@ -4,7 +4,9 @@ Minimal React + TypeScript repro for a TanStack Form typing/declaration-emission
 
 ## What this demonstrates
 
-When an exported `formOptions(...)` value includes `listeners` and TypeScript is configured to emit declarations, the inferred exported type references TanStack Form's internal `FormListenersPropsField` type. Since that type is not exported by `@tanstack/react-form`, TypeScript cannot name the inferred type in the generated `.d.ts` file.
+When an exported `formOptions(...)` value includes `listeners` and TypeScript is configured in a way that emits declarations, the inferred exported type references TanStack Form's internal `FormListenersPropsField` type. Since that type is not exported by `@tanstack/react-form`, TypeScript cannot name the inferred type in the generated `.d.ts` file.
+
+This repro does **not** set `declaration: true` explicitly. It only sets `composite: true`, which is enough to reproduce the issue because composite TypeScript projects emit declarations by default. A stock Vite React TS app with `noEmit: true` does not surface this failure because TypeScript never has to serialize the exported inferred type into a declaration file.
 
 ## Repro steps
 
