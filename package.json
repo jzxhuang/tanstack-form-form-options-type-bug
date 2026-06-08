@@ -1,0 +1,24 @@
+{
+  "name": "tanstack-form-formoptions-listeners-ts4023-repro",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b",
+    "typecheck:repro": "tsc -p tsconfig.app.json --pretty false"
+  },
+  "dependencies": {
+    "@tanstack/react-form": "1.33.0",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  }
+}
